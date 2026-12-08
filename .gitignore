@@ -9,3 +9,4 @@ bw
 nvim/plugin/packer_compiled.lua
 
 __pycache__
+scripts/projects/
