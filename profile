@@ -10,6 +10,7 @@ export PATH="${HOME}/.pyenv/shims:${PATH}"
 export GOROOT=/usr/local/go
 export GOPATH=$HOME/go
 export PATH=$PATH:$HOME/.apparatus/scripts:$GOROOT/bin:$GOPATH/bin
+export PATH="$PATH:$HOME/.apparatus/scripts/projects"
 
 alias rgf='rg --hidden --ignore-vcs --vimgrep --files ~/ | rg'
 alias ggrep='rg . | fzf | cut -d ":" -f 1'
